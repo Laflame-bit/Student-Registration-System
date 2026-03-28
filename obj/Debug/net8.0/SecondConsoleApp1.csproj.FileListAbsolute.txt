@@ -1,0 +1,14 @@
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.AssemblyInfo.cs
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\bin\Debug\net8.0\SecondConsoleApp1.exe
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\bin\Debug\net8.0\SecondConsoleApp1.deps.json
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\bin\Debug\net8.0\SecondConsoleApp1.runtimeconfig.json
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\bin\Debug\net8.0\SecondConsoleApp1.dll
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\bin\Debug\net8.0\SecondConsoleApp1.pdb
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.dll
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\refint\SecondConsoleApp1.dll
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.pdb
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\SecondConsoleApp1.genruntimeconfig.cache
+C:\Users\Olalekan\RiderProjects\SecondConsoleApp1\obj\Debug\net8.0\ref\SecondConsoleApp1.dll
